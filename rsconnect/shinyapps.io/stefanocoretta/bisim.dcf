@@ -1,0 +1,12 @@
+name: bisim
+title: bisim
+username: stefanocoretta
+account: stefanocoretta
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15233002
+bundleId: 10794911
+url: https://stefanocoretta.shinyapps.io/bisim/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
